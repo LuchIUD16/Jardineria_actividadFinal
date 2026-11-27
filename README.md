@@ -31,15 +31,4 @@ Reúne todas las actividades desarrolladas sobre la base de datos *Jardinería*:
     └── README.md                Qué mide cada prueba y cómo leer los resultados
 ```
 
-Los scripts de creación de `Jardineria` y `Staging` de las actividades 2 y 3 son idénticos; se conservan en ambas carpetas para que cada actividad quede completa.
 
-## Cómo reproducir todo (orden de ejecución)
-
-1. `03_AE3_DataMart/scripts/Jardineria.sql` crea y carga la base de origen `jardineria`.
-2. `03_AE3_DataMart/scripts/Staging_Jardineria.sql` crea y carga `staging_jardineria`.
-3. `03_AE3_DataMart/scripts/ETL_DataMart_Jardineria.sql` transforma y carga `datamart_jardineria`.
-4. `04_Pruebas_Calidad_Datos/01_…`, `02_…` y `03_…` ejecutan las pruebas de calidad de cada capa.
-
-## Modelo estrella
-
-Tabla de hechos `Fact_Ventas` (una fila por línea de pedido) y cuatro dimensiones: `Dim_Tiempo`, `Dim_Producto`, `Dim_Cliente` y `Dim_Empleado`.
