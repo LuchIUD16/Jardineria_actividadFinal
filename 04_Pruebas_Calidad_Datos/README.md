@@ -1,6 +1,6 @@
 # Pruebas de calidad de datos
 
-Tres scripts SQL (MariaDB), uno por capa del flujo **origen → staging → Data Mart**. Cada script devuelve una tabla con una fila por prueba:
+Tres scripts SQL , uno por capa del flujo **origen → staging → Data Mart**. Cada script devuelve una tabla con una fila por prueba:
 
 | Columna | Significado |
 |---|---|
@@ -23,9 +23,6 @@ Tres scripts SQL (MariaDB), uno por capa del flujo **origen → staging → Data
 - **Limpieza y normalización:** el ETL eliminó espacios sobrantes y texto con codificación dañada, y unificó países y correos.
 - **Negocio:** el Data Mart reproduce las respuestas del informe de la Actividad 1.
 
-## Cómo ejecutarlas
-
-Con las tres bases creadas (ver el README principal), abrir cada script en DBeaver y ejecutarlo completo (Ctrl+Alt+Shift+X). Guardar una captura del resultado en `evidencia/`.
 
 ## Hallazgos del origen documentados
 
